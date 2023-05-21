@@ -6,7 +6,7 @@
 
 Thanks for the purchase or interest towards the asset, your support is really well-appreciated.
 
-[Trailer](pending)
+[Trailer](https://youtu.be/I9l6QHm8pBY)
 
 [Marketplace Asset](pending)
 
