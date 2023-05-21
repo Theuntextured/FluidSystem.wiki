@@ -12,4 +12,4 @@ Thanks for the purchase or interest towards the asset, your support is really we
 
 Suggested next step:
 
-todo.
+[Setting up the Asset](https://github.com/Theuntextured/FluidSystem/wiki/1.-Setting-up-the-Asset)
